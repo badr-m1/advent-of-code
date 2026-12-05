@@ -1,6 +1,3 @@
-from math import sin, cos, radians
-
-
 def read_file(filename):
     grid = []
     with open(filename, 'r', encoding='utf-8') as f:
@@ -29,17 +26,6 @@ def solve_p1(grid):
     return squares
 
 print(solve_p1(grid))
-
-def rotate(a, b, angle):
-    theta = radians(angle)
-
-    x = b[0] - a[0]
-    y = b[1] - a[1]
-
-    return (
-        a[0] + x * cos(theta) - y * sin(theta),
-        a[1] + x * sin(theta) + y * cos(theta)
-    )
 
 def solve_p2(grid):
     squares = 0
